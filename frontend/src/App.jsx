@@ -1,4 +1,6 @@
+
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   ArrowRight,
   Bookmark,
@@ -142,25 +144,44 @@ function Navbar() {
 
         <nav className={`nav-links ${menuOpen ? "nav-open" : ""}`}>
           <a href="#home" onClick={closeMenu}>Home</a>
-          <a href="/jobs" onClick={closeMenu}>Find Jobs</a>
+
+          <Link to="/jobs" onClick={closeMenu}>
+            Find Jobs
+          </Link>
+
           <a href="#categories" onClick={closeMenu}>Categories</a>
           <a href="#employers" onClick={closeMenu}>For Employers</a>
 
           <div className="mobile-nav-actions">
-            <a href="/login" className="mobile-login" onClick={closeMenu}>
+            <Link
+              to="/login"
+              className="mobile-login"
+              onClick={closeMenu}
+            >
               Sign in
-            </a>
-            <a href="/register" className="button button-primary" onClick={closeMenu}>
+            </Link>
+
+            <Link
+              to="/register"
+              className="button button-primary"
+              onClick={closeMenu}
+            >
               Get Started <ArrowRight size={16} />
-            </a>
+            </Link>
           </div>
         </nav>
 
         <div className="nav-actions">
-          <a href="/login" className="login-link">Sign in</a>
-          <a href="/register" className="button button-primary nav-cta">
+          <Link to="/login" className="login-link">
+            Sign in
+          </Link>
+
+          <Link
+            to="/register"
+            className="button button-primary nav-cta"
+          >
             Get Started <ArrowRight size={16} />
-          </a>
+          </Link>
         </div>
 
         <button
@@ -324,9 +345,9 @@ function CategorySection({ onCategorySelect }) {
             <h2>Find your place in the world of work.</h2>
             <p>Explore opportunities across popular career categories.</p>
           </div>
-          <a href="/jobs" className="text-link">
+          <Link to="/jobs" className="text-link">
             Explore all jobs <ArrowRight size={17} />
-          </a>
+          </Link>
         </div>
 
         <div className="category-grid">
@@ -479,9 +500,9 @@ function FeaturedJobs({ search, location, category }) {
         )}
 
         <div className="jobs-bottom">
-          <a href="/jobs" className="button button-outline">
+          <Link to="/jobs" className="button button-outline">
             Explore more opportunities <ArrowRight size={17} />
-          </a>
+          </Link>
           <p><Bookmark size={15} /> {savedJobs.length} jobs saved in this session</p>
         </div>
       </div>
@@ -585,7 +606,7 @@ function Footer() {
 
         <div className="footer-column">
           <strong>For job seekers</strong>
-          <a href="/jobs">Explore jobs</a>
+          <Link to="/jobs">Explore jobs</Link>
           <a href="#categories">Browse categories</a>
           <a href="#jobs">Career opportunities</a>
         </div>
@@ -664,4 +685,3 @@ export default function App() {
     </>
   );
 }
-
