@@ -1,9 +1,9 @@
 import "dotenv/config";
-
 import app from "./app.js";
 import connectDB from "./config/db.js";
 import mongoose from "mongoose";
 import logger from "./utils/logger.js";
+import cors from "cors";
 
 const PORT = process.env.PORT || 5000;
 const NODE_ENV = process.env.NODE_ENV || "development";
