@@ -12,12 +12,12 @@ import {
   CheckCircle,
 } from "lucide-react";
 
+import "./companyProfile.css";
 import {
   getMyCompany,
   updateMyCompany,
 } from "../services/companyService";
 
-import "./companyProfile.css";
 
 const initialForm = {
   name: "",
