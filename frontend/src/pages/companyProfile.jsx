@@ -17,7 +17,7 @@ import {
   updateMyCompany,
 } from "../services/companyService";
 
-import "./CompanyProfile.css";
+import "./companyProfile.css";
 
 const initialForm = {
   name: "",
