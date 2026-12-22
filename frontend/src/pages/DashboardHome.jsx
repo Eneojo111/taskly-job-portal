@@ -23,7 +23,7 @@ import MyJobs from "./MyJobs";
 import EmployerDashboard from "./EmployerDashboard";
 import EmployerApplications from "./EmployerApplications";
 import EmployerInterviews from "./EmployerInterviews";
-import CompanyProfile from "./CompanyProfile";
+import CompanyProfile from "./companyProfile";
 import RecruiterManagement from "./RecruiterManagement";
 import Candidates from "./Candidates";
 import AdminUsers from "./AdminUsers";
