@@ -1,0 +1,205 @@
+.dashboard-refresh-button {
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid #e3eaff;
+  border-radius: 8px;
+  background: #fff;
+  color: #477bff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.dashboard-refresh-button:hover {
+  border-color: #477bff;
+  background: #f4f7ff;
+}
+
+.dashboard-refresh-button:disabled {
+  cursor: wait;
+  opacity: .6;
+}
+
+.dashboard-refresh-button span {
+  font-size: 16px;
+}
+
+.dashboard-data-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 15px;
+  padding: 12px 14px;
+  border: 1px solid #f1dfc5;
+  border-radius: 9px;
+  background: #fffaf2;
+  color: #95651f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.dashboard-data-error button {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #f6ead5;
+  color: #825719;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.dashboard-data-loading {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  color: #8995aa;
+  font-size: 11px;
+}
+
+.dashboard-activity-content {
+  min-width: 0;
+}
+
+.dashboard-activity-list {
+  display: grid;
+  margin-top: 13px;
+}
+
+.dashboard-activity-item {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.dashboard-activity-item:last-child {
+  border-bottom: 0;
+}
+
+.dashboard-activity-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.activity-application {
+  background: #edf3ff;
+  color: #477bff;
+}
+
+.activity-saved {
+  background: #e9f8f3;
+  color: #19a982;
+}
+
+.activity-interview {
+  background: #fff5e9;
+  color: #d58b2e;
+}
+
+.dashboard-activity-copy {
+  min-width: 0;
+  flex: 1;
+  display: grid;
+  gap: 4px;
+}
+
+.dashboard-activity-copy strong {
+  overflow: hidden;
+  color: #34415a;
+  font-size: 10px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-activity-copy span {
+  overflow: hidden;
+  color: #7d879b;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-activity-copy small {
+  color: #a0a9b9;
+  font-size: 9px;
+}
+
+.dashboard-activity-status {
+  flex-shrink: 0;
+  padding: 5px 7px;
+  border-radius: 6px;
+  background: #f1f4f9;
+  color: #66738a;
+  font-size: 8px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.status-shortlisted,
+.status-accepted,
+.status-completed {
+  background: #e9f8f3;
+  color: #168b69;
+}
+
+.status-rejected,
+.status-cancelled,
+.status-withdrawn {
+  background: #fff0f0;
+  color: #c34d4d;
+}
+
+.status-reviewing,
+.status-rescheduled,
+.status-pending {
+  background: #fff5e9;
+  color: #b47b2d;
+}
+
+.status-saved {
+  background: #edf3ff;
+  color: #477bff;
+}
+
+@media (max-width: 600px) {
+  .dashboard-section-heading {
+    align-items: center;
+  }
+
+  .dashboard-refresh-button {
+    min-height: 32px;
+    padding: 0 9px;
+    font-size: 9px;
+  }
+
+  .dashboard-data-error {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-activity-item {
+    flex-wrap: wrap;
+  }
+
+  .dashboard-activity-status {
+    margin-left: 45px;
+  }
+}
